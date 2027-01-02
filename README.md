@@ -589,6 +589,12 @@ And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video stud
   <a href="https://getartcraft.com/apps/cadcraft">CADCraft</a>
 </p>
 
+## License / الترخيص
+
+CADCraft Pixel is a fork of CADCraft by the ArtCraft Team and contributors. Like the upstream project, it is dual-licensed under the MIT License or the Apache License, Version 2.0, at your option (see `LICENSE-MIT` and `LICENSE-APACHE`). Electrical additions by alraaid-pixel, developed with Muse, are offered under the same dual license. Required notices are in `NOTICE`; bundled assets keep their own licenses as listed in `ATTRIBUTION.md`. The private SOSA.SHX font is not included in public packages.
+
+CADCraft Pixel فرع من مشروع CADCraft الأصلي، ومرخّص مثله ترخيصًا مزدوجًا MIT أو Apache-2.0 باختيار المستخدم. الإضافات الكهربائية من alraaid-pixel بمساعدة Muse متاحة بنفس الترخيصين. خط SOSA.SHX الخاص غير موجود في النسخ العامة.
+
 ## License and credits
 
 CADCraft is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
